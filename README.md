@@ -1,2 +1,2 @@
 # Cusco-Reporta
-Platafotma para reportes de incidentes en el Cusco
+Platafotma para reportes de incidencias en Cusco
