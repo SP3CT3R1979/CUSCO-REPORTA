@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reporta Cusco - Incidencias Urbanas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Inter', 'sans-serif'] },
+            colors: {
+              cusco: {
+                50: '#FF9999', 100: '#FF8080', 200: '#FF6666', 300: '#FF4D4D',
+                500: '#D52D00', 600: '#D52D00', 700: '#D52D00', 800: '#D52D00', 900: '#D52D00', // Rojo principal #D52D00
+              },
+              cusco_yellow: {
+                50: '#FFFF99', 100: '#FFFF80', 200: '#FFFF66', 300: '#FFFF4D',
+                500: '#FFA300', 600: '#FFA300', 700: '#FFA300', 800: '#FFA300', 900: '#FFA300', // Amarillo secundario #FFA300
+              }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-gray-50 text-gray-900 font-sans antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

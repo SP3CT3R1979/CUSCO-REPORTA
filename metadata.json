@@ -1,0 +1,8 @@
+{
+  "name": "Reporta Cusco",
+  "description": "Plataforma ciudadana para el reporte y gestión de incidencias urbanas en los distritos de Cusco, potenciada por IA para clasificación y análisis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
